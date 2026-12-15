@@ -1,22 +1,38 @@
 # Eversoul Offline
 
-에버소울의 게임과 서버를 한 Android 앱(evo_s)에서 실행하는 Eversoul Offline의 공개 안내 페이지와 배포 저장소예요.
+**English** | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
 
-- 설치 파일: evo_s APK는 별도로 제공하지 않아요.
-- 소개 페이지 섹션: 정령 일지, 게임 위키, 오프라인 기능(GM 메뉴와 스케줄), 서비스 소식, 플레이 가이드가 한 페이지 안의 섹션으로 들어 있어요. 플레이 가이드는 설치, 첫 실행, 백업과 복원, 파일과 슬롯, 문제 해결을 한국어·영어·일본어·중국어로 안내해요.
-- 페이지 언어: 한국어·영어·일본어·중국어(간체)를 지원하고, 주소의 `?lang=ko`, `?lang=en`, `?lang=ja`, `?lang=zh-CN`으로 바로 열 수 있어요.
-- 문제 제보: [Issues](https://github.com/GarnetRapture/EVO_SP/issues)에 설치한 시각, 서버와 계정, 어떤 화면에서 무엇을 눌렀는지, 직전 상태와 기대한 결과를 함께 남겨 주세요.
+Eversoul Offline runs the Eversoul game and its server together in one Android app (evo_s). This repository holds its public guide page.
 
-## 플레이 환경
+- Guide page: <https://evo.everlib.pro>
+- Installer: the evo_s APK is not provided separately.
+- Page sections: Soul Diary, Game Wiki, Offline-only features (GM menu and schedules), News and Getting started sit on one page. The guide covers installation, first launch, backup and restore, files and slots, and troubleshooting in Korean, English, Japanese and Chinese.
+- Page language: Korean, English, Japanese and Chinese (Simplified). Open a language directly with `?lang=ko`, `?lang=en`, `?lang=ja` or `?lang=zh-CN`.
 
-arm64-v8a를 지원하는 Android 환경에서 실행해요.
+## Play environments
 
-| 환경 | 설치 |
+evo_s runs on Android environments that support arm64-v8a.
+
+| Environment | Installation |
 | --- | --- |
-| Windows · MuMuPlayer | APK 버튼에서 evo_s APK를 선택해요. |
-| Windows · LDPlayer | 창에 APK를 끌어 놓거나 Ctrl + 3으로 설치해요. |
-| Windows · BlueStacks 5 | 창에 APK를 끌어 놓거나 도구 모음의 APK 설치를 써요. |
-| Linux · Waydroid | Wayland 세션에서 `waydroid app install`로 설치해요. |
-| Android 휴대폰·태블릿 | 파일 앱에서 APK를 열어 설치해요. |
+| Windows · MuMuPlayer | Select the evo_s APK with the APK button. |
+| Windows · LDPlayer | Drag the APK onto the window or press Ctrl + 3. |
+| Windows · BlueStacks 5 | Drag the APK onto the window or use Install APK in the toolbar. |
+| Linux · Waydroid | Install it with `waydroid app install` in a Wayland session. |
+| Android phone · tablet | Open the APK in the Files app and install it. |
 
-iOS에서는 이 APK를 설치할 수 없어요. 업데이트 전에는 GM 메뉴에서 DB를 내보내 두세요.
+The APK cannot be installed on iOS. Export your DB from the GM menu before updating.
+
+## Reporting a bug
+
+1. Search the [existing issues](https://github.com/GarnetRapture/EVO_SP/issues) for the same problem first.
+2. Open a [new issue](https://github.com/GarnetRapture/EVO_SP/issues/new/choose) and choose the bug report form in your language.
+3. Fill in these 5 items.
+   - The name of the installed game file and the date you installed it
+   - The device you play on (MuMu, LDPlayer, phone and so on)
+   - Your account UID and nickname
+   - The screen where it happened, the button you pressed, the state just before, and the result you expected
+   - The time the problem happened
+4. Attach the log folder. Each launch creates a new folder with 2 log files under `Download/EverSoul/Logs` in device storage. Compress the folder of the launch where the problem happened into a zip file and drag it into the issue.
+
+Logs of finished launches are deleted automatically after 24 hours, so copy the folder somewhere else as soon as the problem happens. Remember the last screen that worked and the button you pressed next: a problem that can be repeated is found much faster.
