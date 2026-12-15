@@ -34,5 +34,3 @@ The APK cannot be installed on iOS. Export your DB from the GM menu before updat
    - The screen where it happened, the button you pressed, the state just before, and the result you expected
    - The time the problem happened
 4. Attach the log folder. Each launch creates a new folder with 2 log files under `Download/EverSoul/Logs` in device storage. Compress the folder of the launch where the problem happened into a zip file and drag it into the issue.
-
-Logs of finished launches are deleted automatically after 24 hours, so copy the folder somewhere else as soon as the problem happens. Remember the last screen that worked and the button you pressed next: a problem that can be repeated is found much faster.
