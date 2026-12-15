@@ -1,0 +1,1 @@
+{"columns":["No","EventGroup","MapPath","CharacterPath","BgmPath","PhaseGauge","PlayTime","LimitValue","EnterPrice","FeverMax","FeverGauge","FeverPhase","FeverPoint","FeverAuto","FeverAttack","TimePoint"],"rows":[[1,1,"CH_Event_Honglan_Map","CH_Event_Honglan","BGM_SummerMiniGame","[1500,8500]",150,1,"[200,200]",100,7,75,1000,2,6,1000]]}
