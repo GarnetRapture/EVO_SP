@@ -6,7 +6,7 @@ Eversoul Offline runs the Eversoul game and its server together in one Android a
 
 - Guide page: <https://evo.everlib.pro>
 - Installer: download the evo_s APK from the [latest release](https://github.com/GarnetRapture/EVO_SP/releases/latest). Apply for an account on the first launch; you can play once the operator approves you.
-- **Played before? Always run evo_fix first, then open the new evo_s.** evo_fix, in the same release, backs up your existing databases first, then moves your assets and fixes errors. It needs Android 13 or later.
+- **If you played before, run evo_fix before opening the new evo_s.** Keep the previous app installed if evo_fix cannot verify the databases or assets. evo_fix requires Android 13 or later. New players only need evo_s.
 - Page sections: Soul Diary, Game Wiki, Offline-only features (GM menu and schedules), News and Getting started sit on one page. The guide covers installation, first launch, backup and restore, files and slots, and troubleshooting in Korean, English, Japanese and Chinese.
 - Page language: Korean, English, Japanese and Chinese (Simplified). Open a language directly with `?lang=ko`, `?lang=en`, `?lang=ja` or `?lang=zh-CN`.
 

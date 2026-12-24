@@ -6,7 +6,7 @@ Eversoul Offline 将永恒灵魂的游戏与服务器放在同一个 Android 应
 
 - 说明页面：<https://evo.everlib.pro>
 - 安装文件：请从[最新发布](https://github.com/GarnetRapture/EVO_SP/releases/latest)下载 evo_s APK。首次启动时提交注册申请，管理员批准后即可游玩。
-- **以前使用过的玩家，请务必先运行 evo_fix，再启动新的 evo_s。** 同一发布中的 evo_fix 会先备份原有的 DB，再转移资源并修复错误。需要 Android 13 或更高版本。
+- **老玩家请先运行 evo_fix，再打开新版 evo_s。如果提示无法核对数据库或资源，请保留旧应用。** evo_fix 需要 Android 13 或更高版本。新玩家只需安装 evo_s。
 - 页面内容：精灵日志、游戏百科、离线专属功能（GM 菜单与日程）、服务动态、新手指引都在同一个页面中。游玩指南用韩语、英语、日语和中文说明安装、首次启动、备份与还原、文件与槽位以及故障排除。
 - 页面语言：支持韩语、英语、日语和中文（简体）。在地址后加上 `?lang=ko`、`?lang=en`、`?lang=ja` 或 `?lang=zh-CN` 即可直接以该语言打开。
 
