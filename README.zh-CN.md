@@ -6,7 +6,9 @@ Eversoul Offline 将永恒灵魂的游戏与服务器放在同一个 Android 应
 
 - 说明页面：<https://evo.everlib.pro>
 - 安装文件：请从[最新发布](https://github.com/GarnetRapture/EVO_SP/releases/latest)下载 evo_s APK。首次启动时提交注册申请，管理员批准后即可游玩。
-- **老玩家请先运行 evo_fix，再打开新版 evo_s。如果提示无法核对数据库或资源，请保留旧应用。** evo_fix 需要 Android 13 或更高版本。新玩家只需安装 evo_s。
+- **由于数据迁移问题，需要全新安装 evo_s。** 在旧应用中打开 **GM → 服务器数据管理 → 整个服务器备份**，选择空槽位并点击「保存到此槽」。确认 `Download/EverSoul/DB` 中已生成新的 `slot_*.db` 文件，再退出旧应用。
+- 保留 `Download/EverSoul/server_id.txt`，在同一设备上全新安装 evo_s。若没有已保存的账号，应用会自动恢复与原服务器 ID 匹配的最新完整备份。确认角色已恢复之前，请勿卸载旧应用。
+- **游戏资源需要重新下载。** Hugging Face PRO 用户可在首次启动前创建 `Download/EverSoul/Hf/hf_token.txt` 文件，仅用一行写入本人以 `hf_` 开头的有效令牌，保存后即可通过账号认证下载。请勿分享令牌。
 - 页面内容：精灵日志、游戏百科、离线专属功能（GM 菜单与日程）、服务动态、新手指引都在同一个页面中。游玩指南用韩语、英语、日语和中文说明安装、首次启动、备份与还原、文件与槽位以及故障排除。
 - 页面语言：支持韩语、英语、日语和中文（简体）。在地址后加上 `?lang=ko`、`?lang=en`、`?lang=ja` 或 `?lang=zh-CN` 即可直接以该语言打开。
 
